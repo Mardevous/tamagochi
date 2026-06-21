@@ -1,67 +1,35 @@
 ﻿# tamgochi
 
 
-# Périmètre des tests unitaires
-
-Les tests unitaires du projet ont été réalisés avec **Vitest** afin de valider le bon fonctionnement des principales fonctionnalités métier du Tamagotchi.
+Périmètre des tests unitaires
 
 Le périmètre de test couvre les éléments suivants :
 
-## Gestion du Tamagotchi
+Gestion du Tamagotchi
 
-* Vérification de la création d'un Tamagotchi avec ses valeurs initiales.
-* Validation des attributs principaux (nom, faim, énergie, état de vie).
-* Contrôle de l'évolution de l'état du personnage après différentes actions.
+Vérification de la création d'un Tamagotchi avec ses valeurs initiales.
+Validation des attributs principaux (nom, faim, énergie, état de vie).
+Contrôle de l'évolution de l'état du personnage après différentes actions.
 
-## Gestion de la faim
+Gestion de la faim
 
-* Vérification de la diminution du niveau de faim lors de l'action de nourrissage.
-* Contrôle des valeurs limites afin d'empêcher l'apparition de valeurs négatives.
-* Validation des règles métier liées à la survie du Tamagotchi.
+Vérification de la diminution du niveau de faim lors de l'action de nourrissage.
+Contrôle des valeurs limites afin d'empêcher l'apparition de valeurs négatives.
+Validation des règles métier liées à la survie du Tamagotchi.
 
-## Gestion de l'énergie
+Gestion de l'énergie
 
-* Vérification de la consommation d'énergie lors des activités de jeu.
-* Vérification de la récupération d'énergie lors des périodes de repos ou de sommeil.
-* Contrôle du respect des limites maximales et minimales des statistiques.
+Vérification de la consommation d'énergie lors des activités de jeu.
+Vérification de la récupération d'énergie lors des périodes de repos ou de sommeil.
+Contrôle du respect des limites maximales et minimales des statistiques.
 
-## Gestion du cycle de vie
+Cycle de vie
 
-* Validation des conditions entraînant la mort du Tamagotchi.
-* Vérification de la mise à jour correcte de son état interne.
-* Contrôle des actions déclenchées lors d'un changement d'état.
+Validation des conditions entraînant la mort du Tamagotchi.
+Vérification de la mise à jour correcte de son état interne.
+Contrôle des actions déclenchées lors d'un changement d'état.
 
-## Persistance des données
+Sauvegarde
 
-* Vérification de la sauvegarde des informations du Tamagotchi dans le stockage local.
-* Validation du format des données enregistrées.
-* Contrôle des interactions avec l'API de stockage.
-
-## Utilisation des mocks
-
-Plusieurs tests utilisent les fonctionnalités de mock de Vitest afin d'isoler les dépendances externes :
-
-* Mock de fonctions de notification.
-* Mock du stockage local (`localStorage`).
-* Mock de modules externes.
-* Mock d'appels API via `fetch`.
-
-Ces tests permettent de vérifier les interactions avec les services externes sans dépendre de leur implémentation réelle.
-
-## Gestion de l'asynchrone
-
-Des tests asynchrones ont été mis en place afin de vérifier :
-
-* Les appels API retournant des promesses.
-* Les opérations de sauvegarde asynchrones.
-* Les mises à jour d'état différées.
-
-## Gestion des timers
-
-Des faux timers (`Fake Timers`) ont été utilisés pour tester :
-
-* Les boucles de jeu périodiques.
-* L'augmentation automatique de la faim au fil du temps.
-* Les événements déclenchés après un délai donné.
-
-L'ensemble de ces tests vise à garantir la fiabilité de la logique métier du projet tout en assurant une bonne isolation des dépendances et une maintenance facilitée du code.
+Vérification de la sauvegarde des informations du Tamagotchi dans le stockage local.
+Validation du format des données enregistrées.
